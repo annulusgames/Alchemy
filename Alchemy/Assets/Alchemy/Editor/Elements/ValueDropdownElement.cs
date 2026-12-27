@@ -204,7 +204,7 @@ namespace Alchemy.Editor.Elements
             {
                 label = value;
                 if (display != null) display.label = value;
-                else if (original is AlchemyPropertyField field) field.Label = value;
+                else if (original is AlchemyPropertyField field) @field.Label = value;
                 else if (original is PropertyField propertyField) propertyField.label = value;
                 else if (original != null && original.Q<Label>() is Label originalLabel) originalLabel.text = value;
             }
